@@ -11,6 +11,11 @@
   <meta property="og:url" content="https://abogadocriptana.es/">
   <meta property="og:title" content="Abogado en Campo de Criptana | Pedro Sánchez Jiménez">
   <meta property="og:description" content="Abogado con despacho en Campo de Criptana (Ciudad Real). Impagos, sociedades, divorcios, herencias, despidos y juicios. Primera consulta gratuita.">
+  <meta property="og:image" content="https://abogadocriptana.es/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/icono.png">
+  <link rel="apple-touch-icon" href="img/icono.png">
   <link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "Pedro Sánchez Jiménez, abogado", "alternateName": "PSJLEX", "url": "https://abogadocriptana.es/", "telephone": "+34680618712", "email": "psjlex@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Calle Agustín de la Fuente, 16", "postalCode": "13610", "addressLocality": "Campo de Criptana", "addressRegion": "Ciudad Real", "addressCountry": "ES"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.40021, "longitude": -3.121512}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "17:00", "closes": "20:00"}]}</script>
@@ -184,6 +189,9 @@
   <div class="callbar"><a class="btn" href="tel:+34680618712">Llamar</a><a class="btn" href="https://wa.me/34689051596">WhatsApp</a></div>
 
   <script>
+    document.querySelector('.menu ul').addEventListener('click', function () {
+      this.parentNode.open = false;
+    });
     document.getElementById('callback').addEventListener('submit', function (e) {
       e.preventDefault();
       var d = new FormData(this);
